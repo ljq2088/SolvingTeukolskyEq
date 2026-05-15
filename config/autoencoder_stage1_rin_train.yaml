@@ -158,6 +158,11 @@ atlas_training:
   anchor_backend: pybhpt
   viz_benchmark_backend: pybhpt
 
+  val_benchmark_backend: pybhpt
+  val_benchmark_every: 100
+  val_benchmark_max_cases: 24
+  val_benchmark_at_final: true
+
   anchor_target_ratio: 1.0e-2
   train_seed: 1234
   output_root: outputs/autoencoder_stage1_rin_train
