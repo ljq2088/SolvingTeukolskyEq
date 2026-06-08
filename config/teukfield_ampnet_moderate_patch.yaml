@@ -31,6 +31,12 @@ sampling:
   inner_points: 32
   outer_points: 48
   anchor_points: 64
+  inner_z_min: 0.75
+  inner_z_max: 0.98
+  outer_z_min: 0.005
+  outer_z_max: 0.05
+  R_anchor_z_min: 0.01
+  R_anchor_z_max: 0.90
 boundary:
   patch_dir: null
 loss_weights:
